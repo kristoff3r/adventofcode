@@ -1,0 +1,8 @@
+[package]
+name = "day08-2025"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glam = "0.30.9"
+partitions = "0.2.4"
