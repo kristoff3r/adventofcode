@@ -1,6 +1,6 @@
 [workspace]
 resolver = "3"
-members = ["2022/*", "2023/*", "2024/*", "2025/*", "2026/day01-2026", "util"]
+members = ["2022/*", "2023/*", "2024/*", "2025/*", "2026/day01-2026", "2026/day02-2026", "day03-2026", "util"]
 
 [workspace.dependencies]
 util = { path = "util" }

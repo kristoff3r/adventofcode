@@ -68,11 +68,19 @@ name = "day02-2025"
 version = "0.1.0"
 
 [[package]]
+name = "day02-2026"
+version = "0.1.0"
+
+[[package]]
 name = "day03-2023"
 version = "0.1.0"
 
 [[package]]
 name = "day03-2025"
+version = "0.1.0"
+
+[[package]]
+name = "day03-2026"
 version = "0.1.0"
 
 [[package]]
